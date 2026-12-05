@@ -1,0 +1,825 @@
+[
+  {
+    "id": "6b0c77b669b98c1365216a25",
+    "name": "Coastal Christmas Sweatshirt",
+    "url": "/shop/p/dmlsgck06vzhv0l22ox73lhrlwi7mm",
+    "description": "Celebrate the season with a little coastal charm! This cozy embroidered sweatshirt features festive seaside icons for the perfect blend of beachy vibes and Christmas cheer.",
+    "categories": [
+      "6ab018c551e8655725fb39e9"
+    ],
+    "images": [
+      "/assets/c963722c05ee35ed.jpeg"
+    ],
+    "variants": [
+      {
+        "id": "4bc6d326-31a1-4742-954b-030baafb4256",
+        "sku": "SQ0522418",
+        "options": {
+          "Size": "Small"
+        },
+        "price": 3500,
+        "available": true
+      },
+      {
+        "id": "0463f815-20a6-4506-b778-58023fffbe86",
+        "sku": "SQ7741106",
+        "options": {
+          "Size": "Medium"
+        },
+        "price": 3500,
+        "available": true
+      },
+      {
+        "id": "2670a740-a918-417d-b8ec-c7d11d8e68e9",
+        "sku": "SQ0816756",
+        "options": {
+          "Size": "Large"
+        },
+        "price": 3500,
+        "available": true
+      },
+      {
+        "id": "a0379571-0fbb-4b96-9db5-c68db6e261a4",
+        "sku": "SQ5604515",
+        "options": {
+          "Size": "XLarge"
+        },
+        "price": 3500,
+        "available": true
+      },
+      {
+        "id": "99c002aa-226f-4ffb-8d39-30f55b613a23",
+        "sku": "SQ9085332",
+        "options": {
+          "Size": "2XLarge"
+        },
+        "price": 3500,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "6ac2c3949e3283641100c32a",
+    "name": "Bookish Embroidered Bag Charms",
+    "url": "/shop/p/bookish-embroidered-bag-tags",
+    "description": "Tiny tags. Big bookish energy. Give your favorite bad a little literary personality! These embroidered bookish bag charms are the perfect little accessory for your book bag, tote, backpack, luggage, or wherever your nect reading adventure takes you. Each tag is embroidered with intricate details and finished with a sturdy clip, making it both cute and practical. Which one are you taking on your next adventure?",
+    "categories": [
+      "6ac2c095214adb58f76d97d2",
+      "6ab018ce8f7bb96f8f6b6d9f"
+    ],
+    "images": [
+      "/assets/7eb4ccf9ecad8446.jpeg"
+    ],
+    "variants": [
+      {
+        "id": "d5212f2a-6093-40ae-b125-73b3614c8e75",
+        "sku": "SQ9528762",
+        "options": {
+          "Design": "Fireheart"
+        },
+        "price": 1500,
+        "available": true
+      },
+      {
+        "id": "64995588-5cd6-461f-8b31-dc75b3a4d79c",
+        "sku": "SQ0139033",
+        "options": {
+          "Design": "City of Starlight"
+        },
+        "price": 1500,
+        "available": true
+      },
+      {
+        "id": "d94ebd79-cfcc-4ffb-ad36-fb06ec22bf96",
+        "sku": "SQ4084214",
+        "options": {
+          "Design": "Dragon Reader"
+        },
+        "price": 1500,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "6ad167b7bdcf6160773eec6f",
+    "name": "Custom Dog Bag Charm",
+    "url": "/shop/p/dog-bag-tag",
+    "description": "A little something special for your favorite furry friend. These custom embroidered dog bag charms are the sweetest way to add a personalized touch to your everyday bags, dog-walking essentials, or travel accessories. Customize after adding to cart!",
+    "categories": [
+      "6ab018d3d5e67563c3b21c07",
+      "6ab018ce8f7bb96f8f6b6d9f"
+    ],
+    "images": [
+      "/assets/721fa7dbcd4e37ec.jpeg",
+      "/assets/3ec71f396644491b.jpeg",
+      "/assets/48e6117b350ede1e.png",
+      "/assets/0e568a7118dee7f4.png"
+    ],
+    "variants": [
+      {
+        "id": "127d9194-4a0a-4e39-9dd1-d935071c6b5b",
+        "sku": "SQ6584976",
+        "options": {},
+        "price": 1800,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "6ad170c2ae48757ac42430d5",
+    "name": "Starlight Dreams Sleeve",
+    "url": "/shop/p/starlight-dreams-sleeve",
+    "description": "A little dark, a little magical, and completely bookish. This sleeve features all the perfect icons for the ACOTAR lovers. It\u2019s perfect for readers who gravitate towards morally grey characters, discussions about wingspans, and stories that keep them reading long past bedtime. Measurements: 7.9\u201d x 9.8\u201d (in photo is my 2023 kindle paperwhite)",
+    "categories": [
+      "6ac2c095214adb58f76d97d2",
+      "6ab018d3d5e67563c3b21c07"
+    ],
+    "images": [
+      "/assets/a3f1b67c56adec7e.jpeg"
+    ],
+    "variants": [
+      {
+        "id": "a2f747a1-0696-4f9d-b462-4663d6c98c7c",
+        "sku": "SQ3280514",
+        "options": {},
+        "price": 2000,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "6ad17000ec1dfb0e49fbe95e",
+    "name": "Dragon Reader Sleeve",
+    "url": "/shop/p/dragon-reader-sleeve",
+    "description": "For the reader who would rather be lost in the fantasy world. Featurig a dreamy mix of dragons, flowers, books, moons, and magical details, thissleeveis made for romantasy lovers and readers who always have one more chapter to read. Not to mention, it\u2019s obviously Fourth Wing inspired. Measurements: 7.9\u201d x 9.8\u201d (in photo is my 2023 kindle paperwhite)",
+    "categories": [
+      "6ac2c095214adb58f76d97d2",
+      "6ab018d3d5e67563c3b21c07"
+    ],
+    "images": [
+      "/assets/16bab26b84eef210.jpeg"
+    ],
+    "variants": [
+      {
+        "id": "7c50c963-ac08-4d1d-a2d2-4f0ede7fdfbd",
+        "sku": "SQ8983704",
+        "options": {},
+        "price": 2000,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "6ad16e36ae48757ac4242e74",
+    "name": "Romance Reader Sleeve",
+    "url": "/shop/p/romance-reader-sleeve",
+    "description": "A little bookish charm for your next reading adventure. This adorable ereader/book sleeve may seem innocent but she\u2019s got secrets hidden on her shelves and has a front pocket. It\u2019s a must-have accessory for readers who love a cozy reading nook and want to take their stories on the go. Waterproof and perfect for your next trip. Measurements: 7.9\u201d x 9.8\u201d (in photo is my 2023 11th gen kindle paperwhite)",
+    "categories": [
+      "6ac2c095214adb58f76d97d2",
+      "6ab018d3d5e67563c3b21c07"
+    ],
+    "images": [
+      "/assets/b7d721a14947f442.jpeg"
+    ],
+    "variants": [
+      {
+        "id": "a01dc5fd-567e-44f7-9c14-d5044ea0e6d6",
+        "sku": "SQ5657730",
+        "options": {},
+        "price": 2000,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "6ac2c290c5665f2e714f6006",
+    "name": "City of Starlight Sweatshirt",
+    "url": "/shop/p/city-of-starlight-sweatshirt",
+    "description": "To the stars who listen\u2026and the dreams that are answered. This sweatshirt is for the romantics, dreamers, and readers who would absolutely abandon reality for a night in Velaris. (Myself included)",
+    "categories": [
+      "6ac2c095214adb58f76d97d2",
+      "6ab018c551e8655725fb39e9"
+    ],
+    "images": [
+      "/assets/729ac69be4a8ca31.jpeg"
+    ],
+    "variants": [
+      {
+        "id": "23668414-b56e-44c3-bdea-bb9df4addd25",
+        "sku": "SQ4716243",
+        "options": {
+          "Size": "Small"
+        },
+        "price": 5000,
+        "available": true
+      },
+      {
+        "id": "45718cc7-a941-4aa4-b633-842560dfde0b",
+        "sku": "SQ0249380",
+        "options": {
+          "Size": "Medium"
+        },
+        "price": 5000,
+        "available": true
+      },
+      {
+        "id": "dd5f3581-f2a6-487f-b6fa-9aa5cb73960b",
+        "sku": "SQ6719825",
+        "options": {
+          "Size": "Large"
+        },
+        "price": 5000,
+        "available": true
+      },
+      {
+        "id": "22829af0-e292-4235-b46c-338f68fc18e4",
+        "sku": "SQ5874661",
+        "options": {
+          "Size": "XLarge"
+        },
+        "price": 5000,
+        "available": true
+      },
+      {
+        "id": "2328ee4a-847c-4cec-acae-be04316e4647",
+        "sku": "SQ9082965",
+        "options": {
+          "Size": "2XLarge"
+        },
+        "price": 5500,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "6ac2c1ba214adb58f76d99a3",
+    "name": "You Do Not Yield Sweatshirt",
+    "url": "/shop/p/you-do-not-yield-sweatshirt",
+    "description": "Inspired by the iconic queen in the TOG saga, this embroidered sweatshirt features an intricate sword, celestial details, and our Fireheart. Perfect bookworms who have survived emotional damage, fictional heartbreak, and way too many chapters in one sitting. For the readers who know\u2026we do not yield.",
+    "categories": [
+      "6ac2c095214adb58f76d97d2",
+      "6ab018c551e8655725fb39e9"
+    ],
+    "images": [
+      "/assets/1ccc54a5f0dd20e5.jpeg"
+    ],
+    "variants": [
+      {
+        "id": "75a47109-7734-4591-9ad9-052b50249ce3",
+        "sku": "SQ9056633",
+        "options": {
+          "Size": "Small"
+        },
+        "price": 4500,
+        "available": true
+      },
+      {
+        "id": "1a4005b6-31d9-4b18-ade5-e8551bd2de5b",
+        "sku": "SQ7854428",
+        "options": {
+          "Size": "Medium"
+        },
+        "price": 4500,
+        "available": true
+      },
+      {
+        "id": "6dcae2c9-6368-4ca9-bc9f-3fd4402591e8",
+        "sku": "SQ8662059",
+        "options": {
+          "Size": "Large"
+        },
+        "price": 4500,
+        "available": true
+      },
+      {
+        "id": "33e7b097-c7c0-4284-aedd-797f8cb7dc25",
+        "sku": "SQ0647972",
+        "options": {
+          "Size": "XLarge"
+        },
+        "price": 4500,
+        "available": true
+      },
+      {
+        "id": "bd9f9d2b-15cb-4df6-8609-6266e4a2b548",
+        "sku": "SQ4674924",
+        "options": {
+          "Size": "2XLarge"
+        },
+        "price": 5000,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "6ac2c0b6214adb58f76d980b",
+    "name": "Morally Grey Sweatshirt",
+    "url": "/shop/p/morally-grey-sweatshirt",
+    "description": "For readers who like their fictional men (or women) morally questionable and their books impossible to put down. Welcome to the Morally Grey Book Club-where the red flags are fictional, the love interests are questionable, and we\u2019re absolutely going to defend them anyway.",
+    "categories": [
+      "6ac2c095214adb58f76d97d2",
+      "6ab018c551e8655725fb39e9"
+    ],
+    "images": [
+      "/assets/77d8cf07a43f75ea.jpeg"
+    ],
+    "variants": [
+      {
+        "id": "fc6dc55c-f7dd-4f62-a96b-602db47b4309",
+        "sku": "SQ3262671",
+        "options": {
+          "Size": "Small"
+        },
+        "price": 4000,
+        "available": true
+      },
+      {
+        "id": "005d7b55-874c-415c-a4c3-277b2a7efe3a",
+        "sku": "SQ8890003",
+        "options": {
+          "Size": "Medium"
+        },
+        "price": 4000,
+        "available": true
+      },
+      {
+        "id": "fc1619cb-febd-4986-982e-ffe6588e62cc",
+        "sku": "SQ4630306",
+        "options": {
+          "Size": "Large"
+        },
+        "price": 4000,
+        "available": true
+      },
+      {
+        "id": "13dc13fc-47da-47fb-a1ed-cf7c08ec0eff",
+        "sku": "SQ1737772",
+        "options": {
+          "Size": "XLarge"
+        },
+        "price": 4000,
+        "available": true
+      },
+      {
+        "id": "6c240cd8-65d3-4dd6-8246-5554ee0278de",
+        "sku": "SQ6843968",
+        "options": {
+          "Size": "2XLarge"
+        },
+        "price": 4500,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "6ac2bef49e3283641100bdab",
+    "name": "Dragon Reader Sweatshirt",
+    "url": "/shop/p/dragon-reader-sweatshirt",
+    "description": "A tragedy? Perhaps. An inconvenience? Absolutely. For the reader who refuses to go anywhere without a book (and may experience separation anxiety when they do). This top is basically a love letter to your never-ending TBR. Because a reader can survive without their book\u2026but why should they have to?",
+    "categories": [
+      "6ac2c095214adb58f76d97d2",
+      "6ab018c551e8655725fb39e9"
+    ],
+    "images": [
+      "/assets/879c269f509a04dc.jpeg"
+    ],
+    "variants": [
+      {
+        "id": "850a1d18-56e6-4093-a1a8-13181df96d30",
+        "sku": "SQ1176781",
+        "options": {
+          "Size": "Small"
+        },
+        "price": 4500,
+        "available": true
+      },
+      {
+        "id": "ca51d6b3-fa97-400d-9e74-ed5210ba7dc3",
+        "sku": "SQ2980079",
+        "options": {
+          "Size": "Medium"
+        },
+        "price": 4500,
+        "available": true
+      },
+      {
+        "id": "526078ea-ba97-469b-ba0f-c6d314dfed58",
+        "sku": "SQ0742160",
+        "options": {
+          "Size": "Large"
+        },
+        "price": 4500,
+        "available": true
+      },
+      {
+        "id": "2ebebb15-5031-4ce8-a5a6-3b0b4b19af57",
+        "sku": "SQ2022187",
+        "options": {
+          "Size": "XLarge"
+        },
+        "price": 4500,
+        "available": true
+      },
+      {
+        "id": "5976b3d1-6000-403d-8b35-ed0b52f7fd41",
+        "sku": "SQ7836951",
+        "options": {
+          "Size": "2XLarge"
+        },
+        "price": 5000,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "6aafe736ba7cf87864ac396e",
+    "name": "Seersucker Makeup Pouch",
+    "url": "/shop/p/product-6-yrdld-pcpw6-we3sw-987x8-frg9g",
+    "description": "The perfect pouch for everyday items, girls\u2019 trips, cruises, bridesmaids gifts, and more! Customize by adding your monogram, name or saying. This price includes up to 12 characters embroidered on the pouch.",
+    "categories": [
+      "6ab018ce8f7bb96f8f6b6d9f"
+    ],
+    "images": [
+      "/assets/70bd0d2f22bb4f8f.jpeg",
+      "/assets/a6281dba56aa8d26.jpeg",
+      "/assets/ad2079fcd0e31153.jpeg",
+      "/assets/0459b0f3a278c38e.png",
+      "/assets/ef67873bf901d847.png",
+      "/assets/69b8e094dc909e73.png"
+    ],
+    "variants": [
+      {
+        "id": "30d9399d-8578-4e23-96a6-ed69bc0b3f17",
+        "sku": "SQ8415387",
+        "options": {
+          "Pouch Color": "Black"
+        },
+        "price": 2000,
+        "available": true
+      },
+      {
+        "id": "e9903db2-0968-49f0-ac27-3ae889c39abc",
+        "sku": "SQ8050385",
+        "options": {
+          "Pouch Color": "Coral"
+        },
+        "price": 2000,
+        "available": true
+      },
+      {
+        "id": "8f471ce0-8e36-4eff-bded-135bf6509ac0",
+        "sku": "SQ8721655",
+        "options": {
+          "Pouch Color": "Pink"
+        },
+        "price": 2000,
+        "available": true
+      },
+      {
+        "id": "2a2b898e-8f3f-40e8-88ef-c9f31791b14b",
+        "sku": "SQ7156593",
+        "options": {
+          "Pouch Color": "Orange"
+        },
+        "price": 2000,
+        "available": true
+      },
+      {
+        "id": "e8adab91-3d2a-4926-887f-359dd1bda52b",
+        "sku": "SQ1276168",
+        "options": {
+          "Pouch Color": "Yellow"
+        },
+        "price": 2000,
+        "available": true
+      },
+      {
+        "id": "24de7575-967c-40d8-8401-35aeb4445c73",
+        "sku": "SQ5082511",
+        "options": {
+          "Pouch Color": "Green"
+        },
+        "price": 2000,
+        "available": true
+      },
+      {
+        "id": "0190006f-b909-4857-a108-15bedc24a5ae",
+        "sku": "SQ7478793",
+        "options": {
+          "Pouch Color": "Teal"
+        },
+        "price": 2000,
+        "available": true
+      },
+      {
+        "id": "dfe1c931-4e16-4e4a-b424-9802f4c42050",
+        "sku": "SQ8088423",
+        "options": {
+          "Pouch Color": "Purple"
+        },
+        "price": 2000,
+        "available": true
+      },
+      {
+        "id": "77490a10-918f-4bb5-8935-b7f2c486052d",
+        "sku": "SQ1600700",
+        "options": {
+          "Pouch Color": "Light Blue"
+        },
+        "price": 2000,
+        "available": true
+      },
+      {
+        "id": "1feb4f03-3f1a-4ac8-b068-baac40848173",
+        "sku": "SQ5507719",
+        "options": {
+          "Pouch Color": "Blue"
+        },
+        "price": 2000,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "6aafe736ba7cf87864ac3972",
+    "name": "Small Canvas Tote",
+    "url": "/shop/p/product-1-ydar7-e8mlb-2h3mp-y23m2-6kacb",
+    "description": "This canvas tote is the perfect little companion to take to the pool, grocery store, or anywhere! This tote features a front pocket and open concept so the possibilities are endless. Customize by adding your monogram, name or saying. This price includes up to 12 characters embroidered on the pouch.",
+    "categories": [
+      "6ab018ce8f7bb96f8f6b6d9f"
+    ],
+    "images": [
+      "/assets/252fd542ad8590cb.jpeg",
+      "/assets/f5e26a484f17ad33.jpeg",
+      "/assets/ccf123df311110e2.jpeg",
+      "/assets/032e72c9d1507037.jpeg",
+      "/assets/a021030e0f3609a5.png",
+      "/assets/6a49dc037f88cfac.png",
+      "/assets/3b5f4d3dbcf17acd.png"
+    ],
+    "variants": [
+      {
+        "id": "bd40d447-ed0f-4d6b-9cc3-6eb96d86334d",
+        "sku": "SQ6714444",
+        "options": {
+          "Color": "Black"
+        },
+        "price": 2000,
+        "available": true
+      },
+      {
+        "id": "fe56b5a4-1dd1-4fde-ab0f-cf0b6c61c2ea",
+        "sku": "SQ9518008",
+        "options": {
+          "Color": "Navy"
+        },
+        "price": 2000,
+        "available": true
+      },
+      {
+        "id": "03711e67-ac82-4bb9-b519-e8bd18888471",
+        "sku": "SQ4418169",
+        "options": {
+          "Color": "Natural"
+        },
+        "price": 2000,
+        "available": true
+      },
+      {
+        "id": "c357bf70-fffe-4fe7-b327-3117251b2439",
+        "sku": "SQ8252371",
+        "options": {
+          "Color": "Pink"
+        },
+        "price": 2000,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "6ab017e9daee865e91b72517",
+    "name": "Large Canvas Tote",
+    "url": "/shop/p/large-canvas-tote",
+    "description": "This perfect canvas tote is the ultimate beach bag. It features a front pocket and open \u201cbucket style\u201d concept. Customize by adding your monogram, name or saying. This price includes up to 12 characters embroidered on the pouch.",
+    "categories": [
+      "6ab018ce8f7bb96f8f6b6d9f"
+    ],
+    "images": [
+      "/assets/235b79b6943e2631.jpeg",
+      "/assets/40f886b4742731a1.jpeg",
+      "/assets/a4ec77bec186ce3b.jpeg",
+      "/assets/84f7a939c1635d67.jpeg",
+      "/assets/ff574204667b4b4a.jpeg",
+      "/assets/7961201165ae3bf2.png",
+      "/assets/7626073b1ba0c574.png",
+      "/assets/8f9968595eed808c.png"
+    ],
+    "variants": [
+      {
+        "id": "cd1627de-4962-4d97-a9f1-31c27d9643a7",
+        "sku": "SQ6701484",
+        "options": {
+          "Color": "Black"
+        },
+        "price": 3000,
+        "available": true
+      },
+      {
+        "id": "f5e943c7-95b4-4b4c-bc06-783fc1faa489",
+        "sku": "SQ8300537",
+        "options": {
+          "Color": "Navy"
+        },
+        "price": 3000,
+        "available": true
+      },
+      {
+        "id": "0ead9918-4f30-43ae-adf0-6d1c1c913ced",
+        "sku": "SQ3070627",
+        "options": {
+          "Color": "Natural"
+        },
+        "price": 3000,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "6aafe736ba7cf87864ac3976",
+    "name": "Fall Vibes Sweatshirt",
+    "url": "/shop/p/product-2-5c6mb-j8mng-zsl73-srtpj-shjyg",
+    "description": "Pumpkin spice, cozy nights, and a sweatshirt you\u2019ll want to live in. Bring on the cool mornings, oversized sweaters, pumpkin everything, and all the cozy little moments that make fall the best season of the year. Basically, your official uniform for your pumpkin-picking season.",
+    "categories": [
+      "6ab018c551e8655725fb39e9"
+    ],
+    "images": [
+      "/assets/f9422d78434ddb8e.jpeg"
+    ],
+    "variants": [
+      {
+        "id": "7ca95c96-6f32-4e3c-9bea-0b2621b76760",
+        "sku": "SQ4957858",
+        "options": {
+          "Size": "Small"
+        },
+        "price": 3500,
+        "available": true
+      },
+      {
+        "id": "1f9d3ca5-c84a-402d-b3e0-6b8380cb8653",
+        "sku": "SQ0394557",
+        "options": {
+          "Size": "Medium"
+        },
+        "price": 3500,
+        "available": true
+      },
+      {
+        "id": "496701df-3c56-49d2-b15d-f24336da8679",
+        "sku": "SQ8485910",
+        "options": {
+          "Size": "Large"
+        },
+        "price": 3500,
+        "available": true
+      },
+      {
+        "id": "edffc1f0-e0c2-4fba-9a85-259f2551e249",
+        "sku": "SQ1723717",
+        "options": {
+          "Size": "XLarge"
+        },
+        "price": 3500,
+        "available": true
+      },
+      {
+        "id": "bc5b85e0-ef14-4b16-ba81-94de71f307ae",
+        "sku": "SQ2020174",
+        "options": {
+          "Size": "2XLarge"
+        },
+        "price": 4000,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "6aafe736ba7cf87864ac397a",
+    "name": "Book Lover Sweatshirt",
+    "url": "/shop/p/product-3-szb2y-gzh2r-tzhkx-b6hhj-hne8z",
+    "description": "A good book, cozy sweatshirt, and absolutely nowhere to be. For the reader who considers a trip to the bookstore a legitimate outing and has just one more chapter (that somehow turns into 100 more pages). There is no such thing as too many books\u2026only not enough bookshelves!",
+    "categories": [
+      "6ac2c095214adb58f76d97d2",
+      "6ab018c551e8655725fb39e9"
+    ],
+    "images": [
+      "/assets/861b211215ffe4ee.jpeg"
+    ],
+    "variants": [
+      {
+        "id": "2d8ba812-ad38-45ac-86f6-cbc6531cedb8",
+        "sku": "SQ5058088",
+        "options": {
+          "Size": "Small"
+        },
+        "price": 3500,
+        "available": true
+      },
+      {
+        "id": "407cd2e8-3f83-47d1-bc01-4753430b0bef",
+        "sku": "SQ2604954",
+        "options": {
+          "Size": "Medium"
+        },
+        "price": 3500,
+        "available": true
+      },
+      {
+        "id": "600c9a54-cbdb-450b-b0f5-3c4be759e7ad",
+        "sku": "SQ2657688",
+        "options": {
+          "Size": "Large"
+        },
+        "price": 3500,
+        "available": true
+      },
+      {
+        "id": "ac52d671-eac0-4a05-bc25-00376c39190f",
+        "sku": "SQ9234806",
+        "options": {
+          "Size": "XLarge"
+        },
+        "price": 3500,
+        "available": true
+      },
+      {
+        "id": "15e3e949-cc09-485f-babc-c0c32f71ee5c",
+        "sku": "SQ6786662",
+        "options": {
+          "Size": "2XLarge"
+        },
+        "price": 4000,
+        "available": true
+      }
+    ]
+  },
+  {
+    "id": "6aafe736ba7cf87864ac396a",
+    "name": "Beach Babe Sweatshirt",
+    "url": "/shop/p/product-5-f98ry-4ll53-cageg-cxhs5-dslb7",
+    "description": "Mentally? Already at the beach. For the girl whose happy place is somewhere between salty air, sandy toes, and a beach day that lasts until sunset. This sweatshirt is made for the coastal girls who refuse to let a little cooler weather stop their beach plans. Beach hair, don\u2019t care-even when it's sweatshirt weather!",
+    "categories": [
+      "6ab018c551e8655725fb39e9"
+    ],
+    "images": [
+      "/assets/15fe389307fb4942.jpeg"
+    ],
+    "variants": [
+      {
+        "id": "b3f9f5f2-706d-47c1-aa54-836ec8095a65",
+        "sku": "SQ2600127",
+        "options": {
+          "Size": "Small"
+        },
+        "price": 3500,
+        "available": true
+      },
+      {
+        "id": "c0d64231-6169-4826-baf7-3c697809391e",
+        "sku": "SQ9983120",
+        "options": {
+          "Size": "Medium"
+        },
+        "price": 3500,
+        "available": true
+      },
+      {
+        "id": "f9e9b292-883c-4d69-8dd3-4e89143c532b",
+        "sku": "SQ8860974",
+        "options": {
+          "Size": "Large"
+        },
+        "price": 3500,
+        "available": true
+      },
+      {
+        "id": "1153eaf4-1b99-4cbd-b38a-a99f4f7ddf69",
+        "sku": "SQ9170906",
+        "options": {
+          "Size": "XLarge"
+        },
+        "price": 3500,
+        "available": true
+      },
+      {
+        "id": "9ed3b749-925f-4fe0-8f6a-21e9357ef900",
+        "sku": "SQ1622416",
+        "options": {
+          "Size": "2Xlarge"
+        },
+        "price": 4000,
+        "available": true
+      }
+    ]
+  }
+]
