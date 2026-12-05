@@ -5,7 +5,16 @@ let timer;
 function notice(message){document.querySelector('#notice').textContent=message;clearTimeout(timer);timer=setTimeout(()=>document.querySelector('#notice').textContent='',4500)}
 document.querySelector('.menu-toggle').addEventListener('click',e=>{const open=e.currentTarget.getAttribute('aria-expanded')!=='true';e.currentTarget.setAttribute('aria-expanded',String(open));document.querySelector('#navigation').classList.toggle('open',open)});
 document.querySelector('#product-search')?.addEventListener('input',e=>{let count=0;document.querySelectorAll('.product-card').forEach(card=>{card.hidden=!card.querySelector('h2').textContent.toLowerCase().includes(e.target.value.trim().toLowerCase());if(!card.hidden)count++});document.querySelector('#result-count').textContent=`${count} product${count===1?'':'s'}`;document.querySelector('#no-results').hidden=count>0});
-document.querySelector('#inquiry')?.addEventListener('submit',e=>{e.preventDefault();const values=new FormData(e.currentTarget);const text=[...values].map(([k,v])=>`${k}: ${v}`).join('\n\n');const url=URL.createObjectURL(new Blob([text],{type:'text/plain;charset=utf-8'}));const link=document.createElement('a');link.href=url;link.download='ladybug-custom-request.txt';link.click();setTimeout(()=>URL.revokeObjectURL(url),1000);document.querySelector('#form-status').textContent='Request downloaded. It has not been sent to Ladybug Stitch Co.'});
+document.querySelector('#inquiry')?.addEventListener('submit',e=>{
+ if(e.submitter?.value!=='download')return;
+ e.preventDefault();
+ const values=new FormData(e.currentTarget);
+ const text=[...values].filter(([key])=>!key.startsWith('_')).map(([k,v])=>`${k}: ${v}`).join('\n\n');
+ const url=URL.createObjectURL(new Blob([text],{type:'text/plain;charset=utf-8'}));
+ const link=document.createElement('a');link.href=url;link.download='ladybug-custom-request.txt';link.click();
+ setTimeout(()=>URL.revokeObjectURL(url),1000);
+ document.querySelector('#form-status').textContent='Request downloaded. Use Submit request to send it to Ladybug Stitch Co.';
+});
 try{
  const response=await fetch('/catalog.json');if(!response.ok)throw Error('Catalog unavailable');const catalog=await response.json();
  let raw=[];try{raw=JSON.parse(localStorage.getItem(cartKey)||'[]')}catch{}
