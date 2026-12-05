@@ -1,9 +1,14 @@
 {
   "trailingSlash": "never",
-  "mimeTypes": {".mjs": "text/javascript"},
+  "mimeTypes": {
+    ".mjs": "text/javascript"
+  },
   "globalHeaders": {
     "X-Content-Type-Options": "nosniff",
     "Referrer-Policy": "strict-origin-when-cross-origin",
     "X-Frame-Options": "DENY"
+  },
+  "platform": {
+    "apiRuntime": "node:22"
   }
 }
