@@ -8,3 +8,19 @@ test('rejects invalid quantities, unknown and unavailable variants',()=>{for(con
 test('rejects empty and oversized carts',()=>{assert.throws(()=>buildSession({...body(),items:[]},catalog));assert.throws(()=>buildSession({...body(),items:Array(21).fill(body().items[0])},catalog));});
 test('idempotency is stable for retries and changes with cart',()=>{const b=body(),first=buildSession(b,catalog).idempotencyKey;assert.equal(first,buildSession(b,catalog).idempotencyKey);b.items[0].notes='Ana';assert.notEqual(first,buildSession(b,catalog).idempotencyKey);});
 test('live keys cannot enable this test integration',()=>{assert.equal(testKey('rk_live_example'),false);assert.equal(testKey('sk_test_example'),true);assert.equal(testKey('rk_test_example'),true);assert.equal(testKey(),false);});
+
+const {liveConfig}=require('../api/shared/checkout.cjs');
+test('live checkout requires live credentials and confirmed tax setup',()=>{
+ assert.throws(()=>liveConfig({CHECKOUT_MODE:'live',STRIPE_LIVE_SECRET_KEY:'sk_test_example',STRIPE_TAX_READY:'true'}));
+ assert.throws(()=>liveConfig({CHECKOUT_MODE:'live',STRIPE_LIVE_SECRET_KEY:'rk_live_example'}));
+ assert.equal(liveConfig({CHECKOUT_MODE:'live',STRIPE_LIVE_SECRET_KEY:'rk_live_example',STRIPE_TAX_READY:'true'}).live,true);
+});
+test('live checkout charges one $15 US shipping rate, adds tax, and retains payment order details',()=>{
+ const {params}=buildSession(body(),catalog,{live:true});
+ assert.equal(params.get('shipping_options[0][shipping_rate_data][fixed_amount][amount]'),'1500');
+ assert.equal(params.get('shipping_address_collection[allowed_countries][0]'),'US');
+ assert.equal(params.get('automatic_tax[enabled]'),'true');
+ assert.equal(params.get('payment_intent_data[metadata][notes_0]'),'Kim');
+ assert.equal(params.get('metadata[store]'),'ladybug-live');
+ assert.equal(params.get('allowed_payment_method_types[0]'),'card');
+});
